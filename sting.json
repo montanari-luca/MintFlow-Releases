@@ -1,6 +1,6 @@
 {
-  "latest": "0.1.0",
-  "windows": "https://github.com/montanari-luca/MintFlow-Releases/releases/download/sting-v0.1.0/Sting_0.1.0_x64-setup.exe",
-  "macos": "https://github.com/montanari-luca/MintFlow-Releases/releases/download/sting-v0.1.0/Sting_0.1.0_universal.dmg",
-  "linux": "https://github.com/montanari-luca/MintFlow-Releases/releases/download/sting-v0.1.0/Sting_0.1.0_amd64.AppImage"
+  "latest": "0.2.0",
+  "windows": "https://github.com/montanari-luca/MintFlow-Releases/releases/download/sting-v0.2.0/Sting_0.2.0_x64-setup.exe",
+  "macos": "https://github.com/montanari-luca/MintFlow-Releases/releases/download/sting-v0.2.0/Sting_0.2.0_universal.dmg",
+  "linux": "https://github.com/montanari-luca/MintFlow-Releases/releases/download/sting-v0.2.0/Sting_0.2.0_amd64.AppImage"
 }
